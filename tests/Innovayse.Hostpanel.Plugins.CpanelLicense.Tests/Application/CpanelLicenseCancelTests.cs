@@ -1,5 +1,6 @@
 using System.Net;
 using Hostpanel.Sdk.Plugins.Enums;
+using Hostpanel.Sdk.Plugins.Licences;
 using Innovayse.Hostpanel.Plugins.CpanelLicense.Domain.Enums;
 using Innovayse.Hostpanel.Plugins.CpanelLicense.Domain.Exceptions;
 using Innovayse.Hostpanel.Plugins.CpanelLicense.Tests.Support;
