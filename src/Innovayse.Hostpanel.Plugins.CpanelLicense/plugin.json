@@ -1,0 +1,29 @@
+{
+  "manifestVersion": 2,
+  "id": "cpanellicense",
+  "name": "cPanel License",
+  "version": "1.0.0",
+  "author": "Innovayse",
+  "description": "cPanel and WHM licences for a server IP address, sold through a cPanel Manage2 reseller account: order, move to another IP address, cancel and read the status. The licence is bound to an IP address only; suspending a licence is not offered by Manage2.",
+  "type": "Provisioning",
+  "category": "Hosting / Provisioning",
+  "color": "#ff6c2c",
+  "tags": ["licence", "provisioning", "cpanel", "whm", "reseller"],
+  "entryPoint": "Innovayse.Hostpanel.Plugins.CpanelLicense.Application.CpanelLicenseProvisioningProvider",
+  "sdkVersion": "1.0",
+  "license": "Proprietary",
+  "sdkPackageVersion": "3.19.0",
+  "minHostVersion": "0.12.0",
+  "permissions": [],
+  "documentationUrl": "https://github.com/innovayse/hostpanel-cpanellicense#readme",
+  "supportUrl": "https://github.com/innovayse/hostpanel-cpanellicense/issues",
+  "showInIntegrations": true,
+  "integrationsCategory": "Provisioning",
+  "capabilities": [
+    "licence"
+  ],
+  "serverModules": [
+    "cpanellicense"
+  ],
+  "serverAccountIdLabel": "Group ID"
+}
