@@ -97,5 +97,5 @@ dotnet build -p:NuGetAudit=false
 dotnet test --no-build
 ```
 
-Read `rules/` before changing anything. Releases are described in `rules/plugin.md`. There is no icon or screenshot yet: they
-have to be added before the first marketplace release.
+Read `rules/` before changing anything. Releases are described in `rules/plugin.md`. The listing icon is the official cPanel
+logomark (`assets/icon.svg`); there are no screenshots yet.
